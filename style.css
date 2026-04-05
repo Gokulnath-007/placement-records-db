@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  color: #1e293b;
+  text-align: center;
+}
+
+/* Header */
+h2 {
+  padding: 20px;
+  color: #0d47a1;
+}
+
+/* Container Card */
+.container {
+  width: 80%;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  margin: 10px;
+  width: 220px;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25,118,210,0.3);
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
+
+/* Table */
+table {
+  margin: 20px auto;
+  width: 90%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+th {
+  background: #1976d2;
+  color: white;
+  padding: 12px;
+}
+
+/* Data */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e3f2fd;
+}
+
+/* Hover */
+tr:hover {
+  background: #f1f8ff;
+}
+/* Search */
+#search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+}
+
+/* Count */
+#count {
+  text-align: right;
+  color: #1565c0;
+  font-weight: bold;
+}
+
+/* Buttons inside table */
+.action-btn {
+  padding: 5px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit {
+  background: #facc15;
+  color: black;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
